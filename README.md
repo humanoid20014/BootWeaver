@@ -7,6 +7,14 @@ Claude Code plugin for *BootWeaver: Emulating Smartphone Bootloaders with LLM Ag
 - LLM agents repair one boot hang per iteration, and every difference from real hardware is recorded as a bypass.
 - Three provenance checks confirm that the console output came from the firmware, not from the emulator.
 
+## Replay package
+
+A packaged emulator that replays the Exynos 2200 (Galaxy S23 FE) boot without building anything:
+
+- [BootWeaver replay packages](https://drive.google.com/drive/folders/1h_OB0K6VNHEgIFbkyE6NaT7kCZv0xd33) (`BootWeaver_Exynos2200.zip`, 6.15 GB)
+- Unpack it on Linux or WSL2 (x86_64) and run `bash run.sh`.
+- The package holds the emulator, its inputs and the recorded evidence; the run reaches early kernel execution.
+
 ## How it works
 
 ```
